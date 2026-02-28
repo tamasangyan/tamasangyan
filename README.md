@@ -10,6 +10,7 @@ Senior JavaScript engineer focused on product-centered frontends—React, Next.j
 ## Selected work
 
 - [npm-package-boilerplate](https://github.com/tamasangyan/npm-package-boilerplate) — Built it for myself, but open-sourced for anyone wanting a solid starting point for TS-based libraries with CI/CD, testing, and docs.
+- Contribution to [next-rest-framework](https://github.com/blomqma/next-rest-framework/pull/217) — Added an AI assistant skill and documentation to help teams build typed Next.js APIs faster.
 - Contribution to [module-federation/core](https://github.com/module-federation/core/pull/3467) — Made type extraction reliable for packages with nested entry points, so Module Federation grabs the right types.
 - Contribution to [ji (Atlassian JIRA CLI)](https://github.com/aaronshaf/ji/pull/23) — Fixed `ji mine` command after Atlassian’s search API deprecation.
 
